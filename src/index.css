@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'MyCustomFont';
+  src: url('/fonts/noto-s.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'MyCustomFont';
+  src: url('/fonts/noto-s.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+.custom-font {
+  font-family: 'MyCustomFont', sans-serif !important;
+}
